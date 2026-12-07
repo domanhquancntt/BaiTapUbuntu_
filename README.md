@@ -1,6 +1,7 @@
 # BÀI TẬP THỰC HÀNH UBUNTU
 
 ## Thông tin sinh viên
+- **Họ và tên:** Đỗ Mạnh Quân 
 - **Mã sinh viên:** 2400004
 - **Repository:** BaiTapUbuntu_2400004
 - **Môn học:** Thực hành hệ điều hành Ubuntu
